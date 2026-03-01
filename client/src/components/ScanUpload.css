@@ -1,0 +1,145 @@
+.scan-upload-container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.upload-section {
+  background: white;
+  border-radius: 12px;
+  padding: 30px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.file-input-wrapper input[type="file"] {
+  display: none;
+}
+
+.file-upload-label {
+  display: inline-block;
+  padding: 12px 24px;
+  background-color: #0ea5e9;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.file-upload-label:hover {
+  background-color: #0284c7;
+}
+
+.preview-section {
+  margin: 20px 0;
+}
+
+.preview-image {
+  max-width: 100%;
+  max-height: 400px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.analyze-button {
+  width: 100%;
+  padding: 14px;
+  background-color: #10b981;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.analyze-button:hover:not(:disabled) {
+  background-color: #059669;
+}
+
+.analyze-button:disabled {
+  background-color: #9ca3af;
+  cursor: not-allowed;
+}
+
+.error-message {
+  margin-top: 20px;
+  padding: 15px;
+  background-color: #fee2e2;
+  border-left: 4px solid #ef4444;
+  border-radius: 8px;
+  color: #991b1b;
+}
+
+.results-section {
+  margin-top: 30px;
+}
+
+.result-card {
+  background-color: #f9fafb;
+  padding: 20px;
+  border-radius: 8px;
+  border: 2px solid #e5e7eb;
+}
+
+.prediction {
+  font-size: 18px;
+  margin-bottom: 15px;
+}
+
+.prediction-label {
+  margin-left: 10px;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-weight: bold;
+}
+
+.prediction-label.glioma {
+  background-color: #fef3c7;
+  color: #92400e;
+}
+
+.prediction-label.meningioma {
+  background-color: #dbeafe;
+  color: #1e40af;
+}
+
+.prediction-label.notumor {
+  background-color: #d1fae5;
+  color: #065f46;
+}
+
+.prediction-label.pituitary {
+  background-color: #fce7f3;
+  color: #9f1239;
+}
+
+.confidence {
+  font-size: 16px;
+  margin-bottom: 20px;
+}
+
+.probabilities {
+  margin-top: 20px;
+}
+
+.probability-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.progress-bar {
+  flex: 1;
+  height: 20px;
+  background-color: #e5e7eb;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background-color: #0ea5e9;
+  transition: width 0.3s ease;
+}

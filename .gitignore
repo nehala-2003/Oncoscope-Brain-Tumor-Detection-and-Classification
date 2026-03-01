@@ -1,0 +1,23 @@
+node_modules
+dist
+.DS_Store
+server/public
+vite.config.ts.*
+*.tar.gz
+
+# Environment files (contain secrets)
+.env
+
+# Python
+__pycache__/
+*.pyc
+server/.venv/
+
+# Uploads (user data)
+uploads/*
+!uploads/.gitkeep
+
+# Local/IDE
+.local/
+.vscode/
+*.log
